@@ -1,0 +1,529 @@
+{
+  "exportType": "fusionWidgets",
+  "exportVersion": 1,
+  "requiredAddons": [],
+  "widgets": [
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "releaseChannel": "digital",
+          "releaseStatus": "released",
+          "sortBy": "popularity.desc",
+          "type": "movie",
+          "voteCountGTE": 30
+        }
+      },
+      "id": "starter.new.digital",
+      "limit": 20,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": true,
+          "ratings": true
+        },
+        "cardStyle": "large"
+      },
+      "title": "Recently Released",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "sortBy": "trending.week",
+          "type": "movie"
+        }
+      },
+      "id": "starter.numbered.movies.weekly",
+      "limit": 20,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Top 20 Movies This Week",
+      "type": "row.classic.numbered"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "sortBy": "trending.week",
+          "type": "tv"
+        }
+      },
+      "id": "starter.numbered.tv.weekly",
+      "limit": 20,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Top 20 TV Series This Week",
+      "type": "row.classic.numbered"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Netflix Movies",
+          "listSlug": "top-netflix-movies",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.f9ab22b7-b3d4-4588-acc2-5ffe8e33d7fc",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Netflix Movies",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Netflix Shows",
+          "listSlug": "top-netflix-shows",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.71cad962-3049-48c9-8d82-5409bfa12085",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Netflix Shows",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Disney+ Movies",
+          "listSlug": "top-disney-movies",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.9bbda125-f93f-48e0-bae4-cf2575a628de",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Disney+ Movies",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Disney+ Shows",
+          "listSlug": "top-disney-shows",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.0028bd1b-a022-4546-aa7b-dc998546d92e",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Disney+ Shows",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Prime Movies",
+          "listSlug": "top-amazon-prime-movies",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.ef70b111-0cef-4213-a3bb-08043ea1a287",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Prime Movies",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Prime Shows",
+          "listSlug": "top-amazon-prime-shows",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.a6a40675-e945-4d49-93bf-bf9fd77c71b6",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Prime Shows",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Apple TV+ Movies",
+          "listSlug": "top-apple-tv-movies",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.c7b004f8-8146-4d6c-a95c-b9446260dad3",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Apple TV+ Movies",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "traktList",
+        "payload": {
+          "listName": "Trending Apple TV+ Shows",
+          "listSlug": "top-apple-tv-shows",
+          "username": "snoak"
+        }
+      },
+      "id": "trakt.42693c82-2f20-47b1-9353-162aa162ec82",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Apple TV+ Shows",
+      "type": "row.classic"
+    },
+    {
+      "dataSource": {
+        "kind": "collection",
+        "payload": {
+          "items": [
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "MARVEL Cinematic Universe",
+                    "listSlug": "marvel-cinematic-universe",
+                    "traktId": 1248149,
+                    "username": "Donxy"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "D012A375-68F2-434C-8478-0D4AAC53A24B",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/marvel%20studios.png?raw=true",
+              "title": "Marvel Studios"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Star Wars Collection",
+                    "listSlug": "star-wars-collection",
+                    "traktId": 6,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "A9DE6E09-74B1-48C6-AB05-48E5980158EC",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/0909a43a-512e-4c32-9e89-c699210e1e28.jpeg?raw=true",
+              "title": "Star Wars"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Deadpool Collection",
+                    "listSlug": "deadpool-collection",
+                    "traktId": 3513847,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "A859F98B-8FB1-41B2-9744-F35BF69B6105",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/deadpoolcover.jpg?raw=true",
+              "title": "Deadpool"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Harry Potter Collection",
+                    "listSlug": "harry-potter-collection",
+                    "traktId": 84,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "5A0C17EE-0F29-4C53-91F5-C7B888F2A8CA",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/harry-potter-poster-v2.jpg?raw=true",
+              "title": "Harry Potter"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "The Fast and the Furious Collection",
+                    "listSlug": "the-fast-and-the-furious-collection",
+                    "traktId": 75,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "7B79BEC3-81C5-4E0F-B6CC-09B2127CD311",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/ffcover.png?raw=true",
+              "title": "Fast & The Furious"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "The Lord of the Rings Movies",
+                    "listSlug": "the-lord-of-the-rings-movies",
+                    "traktId": 22000291,
+                    "username": "majeed_pk"
+                  }
+                }
+              ],
+              "hideTitle": false,
+              "id": "A48D8C3E-B16D-444E-BB1D-3C141F376F26",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/lotrposter.png?raw=true",
+              "title": "Lord of the Rings"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Pirates of the Caribbean Collection",
+                    "listSlug": "pirates-of-the-caribbean-collection",
+                    "traktId": 10,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "4AA36A64-3965-4EFF-91F8-B19E4CC30787",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/piratescover.png?raw=true",
+              "title": "Pirates of the Caribbean"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Transformers Collection",
+                    "listSlug": "transformers-collection",
+                    "traktId": 176,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "1A390252-A7BC-47DD-B55B-6FB86B01F0DC",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/transformers.png?raw=true",
+              "title": "Transformers"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "Avatar Collection",
+                    "listSlug": "avatar-collection",
+                    "traktId": 884,
+                    "username": "Trakt"
+                  }
+                }
+              ],
+              "hideTitle": false,
+              "id": "02CE7FB0-B84E-4338-B1A2-8E1CAA6DBBC6",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/avatar.png?raw=true",
+              "title": "Avatar"
+            },
+            {
+              "dataSources": [
+                {
+                  "kind": "traktList",
+                  "payload": {
+                    "listName": "DC Universe (James Gunn's DCU)",
+                    "listSlug": "dc-universe-james-gunn-s-dcu",
+                    "traktId": 31973827,
+                    "username": "FistyTristy"
+                  }
+                }
+              ],
+              "hideTitle": true,
+              "id": "11AA0110-1DD9-4D90-9782-800F6A82DA73",
+              "imageAspect": "wide",
+              "imageURL": "https://github.com/nbr097/nbr097.github.io/blob/gh-pages/public/dc.jpg?raw=true",
+              "title": "DC Universe"
+            }
+          ]
+        }
+      },
+      "id": "collection.b3324584-24ec-4f70-b52b-2d739f7b14f1",
+      "title": "Popular Movie Franchises",
+      "type": "collection.row"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "genreIds": [
+            16,
+            10751
+          ],
+          "sortBy": "popularity.desc",
+          "type": "movie",
+          "voteCountGTE": 50
+        }
+      },
+      "id": "discover.family",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Family & Animation",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "genreIds": [
+            12,
+            14
+          ],
+          "sortBy": "popularity.desc",
+          "type": "movie",
+          "voteCountGTE": 100
+        }
+      },
+      "id": "discover.adventure",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Adventure & Fantasy",
+      "type": "row.classic"
+    },
+    {
+      "cacheTTL": 3600,
+      "dataSource": {
+        "kind": "tmdbDiscover",
+        "payload": {
+          "releaseStatus": "upcoming",
+          "sortBy": "popularity.desc",
+          "type": "movie"
+        }
+      },
+      "id": "discover.upcoming",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Upcoming",
+      "type": "row.classic"
+    }
+  ]
+}
