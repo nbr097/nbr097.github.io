@@ -1,6 +1,9 @@
 {
   "exportType": "fusionWidgets",
   "exportVersion": 1,
+  "requiredAddons": [
+    "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json"
+  ],
   "widgets": [
     {
       "cacheTTL": 3600,
@@ -83,12 +86,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Disney+ Shows",
-          "listSlug": "top-disney-shows",
-          "traktId": 33032903,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "series::12ae3b0.mdblist.86758",
+          "type": "movie"
         }
       },
       "id": "trakt.7389FDC1-F252-423C-A85B-93673A6EA0D8",
@@ -107,12 +109,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Disney+ Movies",
-          "listSlug": "top-disney-movies",
-          "traktId": 33032904,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "movie::12ae3b0.mdblist.86759",
+          "type": "movie"
         }
       },
       "id": "trakt.44CB79FC-05E6-42DE-8D41-45722C290F1E",
@@ -131,12 +132,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Netflix Shows",
-          "listSlug": "top-netflix-shows",
-          "traktId": 33032878,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "series::12ae3b0.mdblist.86751",
+          "type": "movie"
         }
       },
       "id": "trakt.007C72E3-2A8C-4310-93A7-25DB28676F7F",
@@ -155,12 +155,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Netflix Movies",
-          "listSlug": "top-netflix-movies",
-          "traktId": 33032882,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "movie::12ae3b0.mdblist.86752",
+          "type": "movie"
         }
       },
       "id": "trakt.93605C12-9682-4E71-A497-E8C11E7BB123",
@@ -179,12 +178,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Amazon Prime Shows",
-          "listSlug": "top-amazon-prime-shows",
-          "traktId": 33032887,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "series::12ae3b0.mdblist.86753",
+          "type": "movie"
         }
       },
       "id": "trakt.80A478F5-B0D8-478C-845E-ACD66FAB2512",
@@ -203,12 +201,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Amazon Prime Movies",
-          "listSlug": "top-amazon-prime-movies",
-          "traktId": 33032892,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "movie::12ae3b0.mdblist.86755",
+          "type": "movie"
         }
       },
       "id": "trakt.63AFD49A-BEF6-4C21-82A4-6B8299A1395B",
@@ -227,12 +224,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Apple TV+ Shows",
-          "listSlug": "top-apple-tv-shows",
-          "traktId": 33032894,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "series::12ae3b0.mdblist.86756",
+          "type": "movie"
         }
       },
       "id": "trakt.E0386C98-9D76-4263-921B-BAFDAC54C6F0",
@@ -251,12 +247,11 @@
     {
       "cacheTTL": 3600,
       "dataSource": {
-        "kind": "traktList",
+        "kind": "addonCatalog",
         "payload": {
-          "listName": "Top Apple TV+ Movies",
-          "listSlug": "top-apple-tv-movies",
-          "traktId": 33032900,
-          "username": "snoak"
+          "addonId": "https://aiostreamsfortheweebs.midnightignite.me/stremio/97b0b43e-e19b-44e6-9aab-d81988307ebf/eyJpIjoid1AzazV6Y21TRFJheVE3L09lTy9Ddz09IiwiZSI6Im5vdTZsNERrNno4U29FNDM3a0lOczdrYW9HMTQ1WEFtallPQUZYRXZCSjA9IiwidCI6ImEifQ/manifest.json",
+          "catalogId": "movie::12ae3b0.mdblist.86757",
+          "type": "movie"
         }
       },
       "id": "trakt.05C4703A-BA67-4B03-A1D7-F85A8A6318D7",
