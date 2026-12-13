@@ -1,0 +1,30 @@
+{
+  "exportType": "fusionWidgets",
+  "exportVersion": 1,
+  "widgets": [
+    {
+      "cacheTTL": 3600,
+      "id": "mdblist.test",
+      "limit": 50,
+      "presentation": {
+        "aspectRatio": "poster",
+        "badges": {
+          "providers": false,
+          "ratings": true
+        },
+        "cardStyle": "medium"
+      },
+      "title": "Trending Netflix Movies",
+      "type": "row.classic",
+      "dataSource": {
+        "kind": "mdbList",
+        "payload": {
+          "listId": 86752,
+          "listName": "Latest Netflix Movies",
+          "listSlug": "latest-netflix-movies",
+          "username": "snoak"
+        }
+      }
+    }
+  ]
+}
